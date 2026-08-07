@@ -1,0 +1,46 @@
+[
+  {
+    "Author": "KiritsuguuEmiya",
+    "Name": "DcNotify",
+    "Punchline": "Discord push notifications for the Party Finder.",
+    "Description": "A plugin that uses your Discord Webhook to send a notification when party members join or leave, or when a duty finder queue is initiated. Forked from PushyFinder.",
+    "InternalName": "DcNotify",
+    "AssemblyVersion": "1.4.0.0",
+    "TestingAssemblyVersion": null,
+    "RepoUrl": "https://github.com/KiritsuguuEmiya/DcNotify",
+    "ApplicableVersion": "any",
+    "DalamudApiLevel": 15,
+    "Tags": [
+      "party-finder",
+      "afk",
+      "notifications"
+    ],
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "SupportsProfiles": true,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/KiritsuguuEmiya/DcNotify/master/releases/v1.4.0/latest.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/KiritsuguuEmiya/DcNotify/master/releases/v1.4.0/latest.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/KiritsuguuEmiya/DcNotify/master/releases/v1.4.0/latest.zip",
+    "LastUpdate": 1786053691,
+    "DownloadCount": 0,
+    "IconUrl": "https://raw.githubusercontent.com/KiritsuguuEmiya/DcNotify/master/Images/icon.png"
+  },
+  {
+    "Author": "vince",
+    "Name": "HuntTrainAuto",
+    "InternalName": "HuntTrainAuto",
+    "AssemblyVersion": "0.0.0.1",
+    "Description": "Follows a hunt train conductor: parses map flags, auto-teleports, mounts and navigates with vnavmesh, unmounts at the spot, follows party to the pull, and engages combat with Rotation Solver Reborn.",
+    "Punchline": "Automated hunt train follower.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/KiritsuguuEmiya/AutoHunt",
+    "DalamudApiLevel": 15,
+    "LoadPriority": 0,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
+    "DownloadLinkUpdate": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
+    "DownloadLinkTesting": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
+    "LastUpdate": 1786130449
+  }
+]
