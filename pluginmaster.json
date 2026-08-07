@@ -36,6 +36,12 @@
     "RepoUrl": "https://github.com/KiritsuguuEmiya/AutoHunt",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
+    "Tags": [
+      "hunt",
+      "train",
+      "teleport",
+      "automation"
+    ],
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadLinkInstall": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
