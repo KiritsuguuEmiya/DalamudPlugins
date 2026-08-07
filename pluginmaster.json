@@ -1,13 +1,13 @@
 [
   {
-    "Author": "KiritsuguuEmiya",
+    "Author": "Kiri12121212",
     "Name": "DcNotify",
     "Punchline": "Discord push notifications for the Party Finder.",
     "Description": "A plugin that uses your Discord Webhook to send a notification when party members join or leave, or when a duty finder queue is initiated. Forked from PushyFinder.",
     "InternalName": "DcNotify",
     "AssemblyVersion": "1.5.0.0",
     "TestingAssemblyVersion": null,
-    "RepoUrl": "https://github.com/KiritsuguuEmiya/DcNotify",
+    "RepoUrl": "https://github.com/Kiri12121212/DcNotify",
     "ApplicableVersion": "any",
     "DalamudApiLevel": 15,
     "Tags": [
@@ -18,22 +18,22 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "SupportsProfiles": true,
-    "DownloadLinkInstall": "https://github.com/KiritsuguuEmiya/DcNotify/releases/latest/download/DcNotify.zip",
-    "DownloadLinkUpdate": "https://github.com/KiritsuguuEmiya/DcNotify/releases/latest/download/DcNotify.zip",
-    "DownloadLinkTesting": "https://github.com/KiritsuguuEmiya/DcNotify/releases/latest/download/DcNotify.zip",
+    "DownloadLinkInstall": "https://github.com/Kiri12121212/DcNotify/releases/latest/download/DcNotify.zip",
+    "DownloadLinkUpdate": "https://github.com/Kiri12121212/DcNotify/releases/latest/download/DcNotify.zip",
+    "DownloadLinkTesting": "https://github.com/Kiri12121212/DcNotify/releases/latest/download/DcNotify.zip",
     "LastUpdate": 1786131588,
     "DownloadCount": 0,
-    "IconUrl": "https://raw.githubusercontent.com/KiritsuguuEmiya/DcNotify/master/Images/icon.png"
+    "IconUrl": "https://raw.githubusercontent.com/Kiri12121212/DcNotify/master/Images/icon.png"
   },
   {
-    "Author": "KiritsuguuEmiya",
+    "Author": "Kiri12121212",
     "Name": "HuntTrainAuto",
     "InternalName": "HuntTrainAuto",
     "AssemblyVersion": "0.1.0.0",
     "Description": "Follows a hunt train conductor: parses map flags, auto-teleports, mounts and navigates with vnavmesh, unmounts at the spot, follows party to the pull, and engages combat with Rotation Solver Reborn.\n\nCommands: /autohunt (or /hta) — open settings. /autohunt clear — clear conductors. /autohunt add <name> or /autohunt <name> — set conductor.",
     "Punchline": "Automated hunt train follower. /autohunt",
     "ApplicableVersion": "any",
-    "RepoUrl": "https://github.com/KiritsuguuEmiya/AutoHunt",
+    "RepoUrl": "https://github.com/Kiri12121212/AutoHunt",
     "DalamudApiLevel": 15,
     "LoadPriority": 0,
     "Tags": [
@@ -44,10 +44,10 @@
     ],
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
-    "DownloadLinkUpdate": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
-    "DownloadLinkTesting": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
+    "DownloadLinkInstall": "https://github.com/Kiri12121212/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
+    "DownloadLinkUpdate": "https://github.com/Kiri12121212/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
+    "DownloadLinkTesting": "https://github.com/Kiri12121212/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
     "LastUpdate": 1786131588,
-    "IconUrl": "https://raw.githubusercontent.com/KiritsuguuEmiya/AutoHunt/master/Images/icon.png"
+    "IconUrl": "https://raw.githubusercontent.com/Kiri12121212/AutoHunt/master/Images/icon.png"
   }
 ]
