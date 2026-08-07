@@ -12,9 +12,9 @@ https://raw.githubusercontent.com/KiritsuguuEmiya/DalamudPlugins/main/pluginmast
 
 ## Plugins
 
-| Plugin | Source |
-|--------|--------|
-| DcNotify | [KiritsuguuEmiya/DcNotify](https://github.com/KiritsuguuEmiya/DcNotify) |
-| HuntTrainAuto | [KiritsuguuEmiya/AutoHunt](https://github.com/KiritsuguuEmiya/AutoHunt) |
+| Plugin | Source | Release asset |
+|--------|--------|---------------|
+| DcNotify | [KiritsuguuEmiya/DcNotify](https://github.com/KiritsuguuEmiya/DcNotify) | `…/releases/latest/download/DcNotify.zip` |
+| HuntTrainAuto | [KiritsuguuEmiya/AutoHunt](https://github.com/KiritsuguuEmiya/AutoHunt) | `…/releases/latest/download/HuntTrainAuto.zip` |
 
-Download zips stay on each plugin’s own repo / Releases. Update plugin versions and download links in `pluginmaster.json` when you ship a new build.
+Both plugins publish **GitHub Releases** with asset `{InternalName}.zip`. After tagging `v*`, each repo’s Release workflow uploads that zip; then bump `AssemblyVersion` / `LastUpdate` here if needed.
