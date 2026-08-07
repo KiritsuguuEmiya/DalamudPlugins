@@ -5,7 +5,7 @@
     "Punchline": "Discord push notifications for the Party Finder.",
     "Description": "A plugin that uses your Discord Webhook to send a notification when party members join or leave, or when a duty finder queue is initiated. Forked from PushyFinder.",
     "InternalName": "DcNotify",
-    "AssemblyVersion": "1.4.0.0",
+    "AssemblyVersion": "1.5.0.0",
     "TestingAssemblyVersion": null,
     "RepoUrl": "https://github.com/KiritsuguuEmiya/DcNotify",
     "ApplicableVersion": "any",
@@ -21,15 +21,15 @@
     "DownloadLinkInstall": "https://github.com/KiritsuguuEmiya/DcNotify/releases/latest/download/DcNotify.zip",
     "DownloadLinkUpdate": "https://github.com/KiritsuguuEmiya/DcNotify/releases/latest/download/DcNotify.zip",
     "DownloadLinkTesting": "https://github.com/KiritsuguuEmiya/DcNotify/releases/latest/download/DcNotify.zip",
-    "LastUpdate": 1786053691,
+    "LastUpdate": 1786131588,
     "DownloadCount": 0,
     "IconUrl": "https://raw.githubusercontent.com/KiritsuguuEmiya/DcNotify/master/Images/icon.png"
   },
   {
-    "Author": "vince",
+    "Author": "KiritsuguuEmiya",
     "Name": "HuntTrainAuto",
     "InternalName": "HuntTrainAuto",
-    "AssemblyVersion": "0.0.0.1",
+    "AssemblyVersion": "0.1.0.0",
     "Description": "Follows a hunt train conductor: parses map flags, auto-teleports, mounts and navigates with vnavmesh, unmounts at the spot, follows party to the pull, and engages combat with Rotation Solver Reborn.",
     "Punchline": "Automated hunt train follower.",
     "ApplicableVersion": "any",
@@ -41,6 +41,7 @@
     "DownloadLinkInstall": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
     "DownloadLinkUpdate": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
     "DownloadLinkTesting": "https://github.com/KiritsuguuEmiya/AutoHunt/releases/latest/download/HuntTrainAuto.zip",
-    "LastUpdate": 1786130449
+    "LastUpdate": 1786131588,
+    "IconUrl": "https://raw.githubusercontent.com/KiritsuguuEmiya/AutoHunt/master/Images/icon.png"
   }
 ]
